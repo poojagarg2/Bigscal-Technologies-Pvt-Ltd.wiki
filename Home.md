@@ -1,0 +1,6 @@
+Welcome to the Bigscal-Technologies-Pvt-Ltd wiki!
+Bigscal is a leading software development company that offers affordable custom software development, Mobile app development, SaaS systems, and business processes automation to the customers.
+
+It’s delivering IT Outsourcing services by combining business domain knowledge, proven methodologies, and technology expertise. Bigscal is a software development company add value to businesses with the help of skilled software professionals to yield high quality solutions. We serve diverse technology requirements for all business sectors including from Startups to Enterprises, Products Companies to Digital Agencies.
+
+Our software development company is prime for turning our clients’ IT vision into reality. From the working experience with clients from all over the world, we are well equipped to work with you in attaining your business goals. Our prime motive is to help our customers to improve customer relations, reduce overall cost and offer the competitive advantage. Our relationship with our clients is long-term, ongoing ever after successful completion of the project.
